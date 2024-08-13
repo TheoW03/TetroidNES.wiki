@@ -1,4 +1,16 @@
+
 # Prerequisites
+
+## External Programs
+I recommend installing cc65 6502 assembler 
+[cc65 download] and adding it to your path
+
+download CMake and either clang or gcc for your compiler
+
+# Set up SFML
+
+## Linux
+
 
 **Fedora Linux:**
 ```
@@ -9,3 +21,12 @@ sudo dnf install SFML-devel gcc-c++ mesa-libGL-devel systemd-devel libXrandr-dev
 ```
 sudo apt-get install clang build-essential libxcursor-dev libxrandr-dev libudev-dev libopenal-dev libflac-dev libvorbis-dev libgl1-mesa-dev libegl1-mesa-dev libdrm-dev libgbm-dev
 ```
+
+## Windows
+
+all you need todo is install glfw3 
+
+[glfw3 download] 
+
+[cc65 download]:<https://cc65.github.io/>
+[glfw3 download]:<https://www.glfw.org/download>
