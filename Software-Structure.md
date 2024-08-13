@@ -1,9 +1,8 @@
-# Software Structure
-
 to learn how to build this please consolidate the readme.md
 
 how does this work from a software stand point
 
+## Init 
 
 in Main the 1st method is called is init 
 
@@ -40,11 +39,11 @@ struct CPU
 ```
 
 
+## Bus
 the bus class
 
 ```C++
-#ifndef BUS_H
-#define BUS_H
+
 class Bus
 {
 private:
@@ -74,11 +73,10 @@ public:
     void print_clock(); //debug methid. shows our clock cycles
     uint16_t get_PC(); //retusns the Real PC 
 };
-#endif
 ```
 
 from then on its a hashmap that points each opCode to a struct instruction 
-
+## fetching and  executing 
 ```C++
 using instructionPointer = void (*)(AddressMode, CPU &); //function ptr for each NES instruction
 enum class AddressMode
