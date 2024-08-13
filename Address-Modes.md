@@ -23,5 +23,7 @@ just returns the PC.
 ## indirect x,y
 16 bit ptr with the LSB in it can offset with x,y
 
+## Resources 
+
 https://www.nesdev.org/obelisk-6502-guide/addressing.html#IDX
 
