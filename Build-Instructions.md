@@ -11,6 +11,7 @@ download CMake and either clang or gcc for your compiler
 
 ## Linux
 
+open a terminal and run the commands for your OS. 
 
 **Fedora Linux:**
 ```
@@ -18,8 +19,11 @@ sudo dnf install SFML-devel gcc-c++ mesa-libGL-devel systemd-devel libXrandr-dev
 ```
 
 **ubuntu linux or other debian based distros**
+
 ```
-sudo apt-get install clang build-essential libxcursor-dev libxrandr-dev libudev-dev libopenal-dev libflac-dev libvorbis-dev libgl1-mesa-dev libegl1-mesa-dev libdrm-dev libgbm-dev freetype*
+sudo apt-get install clang build-essential 
+libxcursor-dev libxrandr-dev libudev-dev 
+libopenal-dev libflac-dev libvorbis-dev libgl1-mesa-dev libegl1-mesa-dev libdrm-dev libgbm-dev freetype*
 ```
 
 ## Windows
