@@ -11,7 +11,7 @@ ex: 0xa9 is LDA immediate but 0xa2 is LDA Zero page.  the address mode can also 
 for instructions that manipulate the Status register and what not they normally take 1 cycle.  (like CLC)
 
 ## Relative 
-for BEQ, BNE ... . this adds a number +/- 0-128 to the PC. which is determined by the next instruction. 
+for BEQ, BNE ... . this adds a number +/- 0-128 to the PC.  
 
 
 ## Immediate 
