@@ -11,16 +11,18 @@ ex: 0xa9 is LDA immediate but 0xa2 is LDA Zero page.  the address mode can also 
 for instructions that manipulate the Status register and what not they normally take 1 cycle.  (like CLC)
 
 ## Relative 
-for BEQ, BNE. it adds on to the PC +/- 128
+for BEQ, BNE ... . this adds a number +/- 0-128 to the PC. which is determined by the next instruction. 
+
 
 ## Immediate 
-just returns the PC. 
+
+a constant 
 
 ## zero page x,y 
 8 bit ptr with offsets of x,y 
 
 ## Absolute x,y
-16 bit ptr with offsets x,y
+16 bit ptr with offsets x,y 
 
 ## indirect x,y
 16 bit ptr with the LSB in it can offset with x,y
