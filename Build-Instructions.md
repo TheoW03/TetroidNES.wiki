@@ -9,6 +9,8 @@ download CMake and either clang or gcc for your compiler
 
 # Set up SFML
 
+sfml is how we render graphics.
+
 ## Linux
 
 open a terminal and run the commands for your OS. 
@@ -34,3 +36,10 @@ all you need todo is install glfw3
 
 [cc65 download]:<https://cc65.github.io/>
 [glfw3 download]:<https://www.glfw.org/download>
+
+# QT 
+
+download QT here 
+
+https://doc.qt.io/qt-6/get-and-install-qt.html
+
